@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:12:31.557Z",
+  "generatedAt": "2026-12-03T11:31:58.984Z",
   "upcoming": [
     {
       "dayLabel": "Today",
@@ -16,19 +16,19 @@
     {
       "dayLabel": "Today",
       "start": "11:15am",
-      "end": "12:15pm",
+      "end": "1:30pm",
       "shared": false
     },
     {
       "dayLabel": "Today",
-      "start": "1:30pm",
-      "end": "2:30pm",
+      "start": "3:00pm",
+      "end": "3:45pm",
       "shared": false
     },
     {
       "dayLabel": "Today",
-      "start": "7:00pm",
-      "end": "8:45pm",
+      "start": "6:30pm",
+      "end": "7:40pm",
       "shared": false
     }
   ]
