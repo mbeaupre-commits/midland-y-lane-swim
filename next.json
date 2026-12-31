@@ -1,18 +1,6 @@
 {
-  "generatedAt": "2026-12-30T21:30:06.510Z",
+  "generatedAt": "2026-12-31T01:51:20.832Z",
   "upcoming": [
-    {
-      "dayLabel": "Today",
-      "start": "7:00pm",
-      "end": "8:45pm",
-      "shared": false
-    },
-    {
-      "dayLabel": "Today",
-      "start": "7:45pm",
-      "end": "8:45pm",
-      "shared": false
-    },
     {
       "dayLabel": "Tomorrow",
       "start": "6:15am",
@@ -29,6 +17,18 @@
       "dayLabel": "Tomorrow",
       "start": "11:15am",
       "end": "1:30pm",
+      "shared": false
+    },
+    {
+      "dayLabel": "Tomorrow",
+      "start": "3:00pm",
+      "end": "3:45pm",
+      "shared": false
+    },
+    {
+      "dayLabel": "Tomorrow",
+      "start": "6:30pm",
+      "end": "7:40pm",
       "shared": false
     }
   ]
